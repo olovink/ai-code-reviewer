@@ -19,3 +19,9 @@ pub struct CodeReviewResponse {
     pub issues: Vec<CodeIssue>,
     pub total_issues: usize,
 }
+
+#[derive(Debug, Serialize)]
+pub struct ErrorResponse {
+    pub status: String,
+    pub message: String,
+}
