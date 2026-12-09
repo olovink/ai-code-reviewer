@@ -1,5 +1,5 @@
 [package]
-name = "AiCodeReviewer"
+name = "ai-code-reviewer"
 version = "0.1.0"
 edition = "2024"
 
